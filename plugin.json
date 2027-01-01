@@ -1,0 +1,11 @@
+{
+  "name": "delta-force-gti-theme",
+  "displayName": "Delta Force // G.T.I. Theme",
+  "description": "《三角洲行动》G.T.I. 官方女干员战斗原画主题（深色夜战 + 低眩光雾灰绿浅色双模式），精选 Steam 官方无水印 4K 女干员正面对枪/持狙原画与 45° 切角动态矢量战术 HUD 阅读框。",
+  "version": "1.3.1",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我微调 Delta Force // G.T.I. 主题的壁纸透明度或荧光绿主色",
+    "为 Delta Force 主题插件再新增一套哈夫克（Haavk）工业暗金橙主题"
+  ]
+}

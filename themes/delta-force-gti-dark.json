@@ -1,0 +1,62 @@
+{
+  "id": "delta-force-gti-dark",
+  "label": "Delta Force // G.T.I.",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0F12",
+    "foreground": "#E4EDF0",
+    "primary": "#12E28F",
+    "primaryForeground": "#04140D",
+    "codeForeground": "#5CF5B8",
+    "sidebar": "#070A0D",
+    "card": "#12191E",
+    "homeGlow": "#12E28F36",
+    "border": "#12E28F22",
+    "cardBorder": "#8FB3C21E",
+    "link": "#56CCF2",
+    "success": "#2CE89B",
+    "warning": "#F2B84B",
+    "error": "#FF6B78",
+    "sidebarStrong": "#040709",
+    "cardStrong": "#172128",
+    "borderStrong": "#12E28F44",
+    "cardBorderStrong": "#8FB3C238"
+  },
+  "syntax": {
+    "comment": "#7D96A3",
+    "punctuation": "#95AEB8",
+    "property": "#7DD3C8",
+    "deleted": "#FF6B78",
+    "inserted": "#2CE89B",
+    "tag": "#34E8A3",
+    "constant": "#F6C86E",
+    "number": "#F2B84B",
+    "string": "#8CE8A4",
+    "attrName": "#E8C27A",
+    "builtin": "#6AD6F7",
+    "operator": "#95AEB8",
+    "variable": "#E4EDF0",
+    "attrValue": "#8CE8A4",
+    "keyword": "#FF7A85",
+    "function": "#1CEB98",
+    "className": "#56CCF2",
+    "regex": "#FF9B6A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/delta-force-gti-dark-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/delta-force-gti-dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chatColumn": {
+      "src": "assets/delta-force-gti-dark-column.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <style>
+    @keyframes hudBreath {
+      0%, 100% { opacity: 0.62; }
+      50% { opacity: 0.96; }
+    }
+    .hud-acc { animation: hudBreath 6.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="tacRail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12E28F" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#12E28F" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#56CCF2" stop-opacity="0.16"/>
+      <stop offset="90%" stop-color="#12E28F" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#12E28F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Non-scaling tactical side rails framing the reading column -->
+  <line x1="6" y1="28" x2="6" y2="972" stroke="url(#tacRail)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  <line x1="994" y1="28" x2="994" y2="972" stroke="url(#tacRail)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+
+  <!-- Mid-height non-distorting tactical scale ticks -->
+  <svg x="0" y="470" width="24" height="60" viewBox="0 0 24 60" preserveAspectRatio="xMinYMid meet">
+    <g stroke="#12E28F" stroke-opacity="0.34" stroke-width="1.2">
+      <line x1="6" y1="10" x2="12" y2="10"/>
+      <line x1="6" y1="20" x2="10" y2="20"/>
+      <line x1="6" y1="30" x2="15" y2="30" stroke="#5CF5B8" stroke-opacity="0.58"/>
+      <line x1="6" y1="40" x2="10" y2="40"/>
+      <line x1="6" y1="50" x2="12" y2="50"/>
+    </g>
+  </svg>
+  <svg x="976" y="470" width="24" height="60" viewBox="0 0 24 60" preserveAspectRatio="xMaxYMid meet">
+    <g stroke="#12E28F" stroke-opacity="0.34" stroke-width="1.2">
+      <line x1="12" y1="10" x2="18" y2="10"/>
+      <line x1="14" y1="20" x2="18" y2="20"/>
+      <line x1="9" y1="30" x2="18" y2="30" stroke="#5CF5B8" stroke-opacity="0.58"/>
+      <line x1="14" y1="40" x2="18" y2="40"/>
+      <line x1="12" y1="50" x2="18" y2="50"/>
+    </g>
+  </svg>
+
+  <!-- 45-degree chamfered Delta Force corner HUD brackets (aspect-ratio locked) -->
+  <g class="hud-acc">
+    <svg x="0" y="0" width="46" height="46" viewBox="0 0 46 46" preserveAspectRatio="xMinYMin meet">
+      <path d="M6 34 L6 13 L13 6 L34 6" fill="none" stroke="#12E28F" stroke-width="1.7" stroke-linecap="square"/>
+      <rect x="13" y="13" width="4" height="4" fill="#12E28F"/>
+      <line x1="21" y1="15" x2="29" y2="15" stroke="#56CCF2" stroke-opacity="0.6" stroke-width="1.2"/>
+    </svg>
+    <svg x="954" y="0" width="46" height="46" viewBox="0 0 46 46" preserveAspectRatio="xMaxYMin meet">
+      <path d="M12 6 L33 6 L40 13 L40 34" fill="none" stroke="#12E28F" stroke-width="1.7" stroke-linecap="square"/>
+      <rect x="29" y="13" width="4" height="4" fill="#F2B84B"/>
+      <line x1="17" y1="15" x2="25" y2="15" stroke="#56CCF2" stroke-opacity="0.6" stroke-width="1.2"/>
+    </svg>
+    <svg x="0" y="954" width="46" height="46" viewBox="0 0 46 46" preserveAspectRatio="xMinYMax meet">
+      <path d="M6 12 L6 33 L13 40 L34 40" fill="none" stroke="#12E28F" stroke-width="1.7" stroke-linecap="square"/>
+      <rect x="13" y="29" width="4" height="4" fill="#56CCF2"/>
+    </svg>
+    <svg x="954" y="954" width="46" height="46" viewBox="0 0 46 46" preserveAspectRatio="xMaxYMax meet">
+      <path d="M40 12 L40 33 L33 40 L12 40" fill="none" stroke="#12E28F" stroke-width="1.7" stroke-linecap="square"/>
+      <rect x="29" y="29" width="4" height="4" fill="#12E28F"/>
+    </svg>
+  </g>
+</svg>
