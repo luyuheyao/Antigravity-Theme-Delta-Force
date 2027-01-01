@@ -1,7 +1,7 @@
 {
   "name": "delta-force-gti-theme",
   "displayName": "Delta Force // G.T.I. Theme",
-  "description": "《三角洲行动》G.T.I. 官方女干员战斗原画主题（深色夜战 + 低眩光雾灰绿浅色双模式），精选 Steam 官方无水印 4K 女干员正面对枪/持狙原画与 45° 切角动态矢量战术 HUD 阅读框。",
+  "description": "《三角洲行动》G.T.I. 官方干员战斗原画主题（深色夜战 + 低眩光高对比雾灰绿浅色双模式），精选 Steam 官方无水印 4K 干员原画（含干员「液氮」激战、正面持狙与滑铲对枪）及 45° 切角动态矢量战术 HUD 阅读框。",
   "version": "1.3.1",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
